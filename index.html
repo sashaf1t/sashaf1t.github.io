@@ -1,1 +1,149 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+<title>RE:КОМПОЗИЦИЯ</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:'Inter',sans-serif;
+background:#1e1e1e;
+color:white;
+overflow-x:hidden;
+}
+
+.hero{
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:30px;
+background:
+linear-gradient(
+180deg,
+rgba(0,0,0,.35),
+rgba(0,0,0,.75)
+),
+url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=1600');
+background-size:cover;
+background-position:center;
+text-align:center;
+}
+
+.container{
+max-width:700px;
+}
+
+.brand{
+font-size:14px;
+letter-spacing:4px;
+color:#d4af37;
+margin-bottom:20px;
+font-weight:700;
+}
+
+h1{
+font-size:56px;
+line-height:1;
+font-weight:800;
+margin-bottom:25px;
+
+text-shadow:
+0 0 20px rgba(212,175,55,.35);
+}
+
+.gold{
+color:#d4af37;
+}
+
+.subtitle{
+font-size:22px;
+line-height:1.5;
+margin-bottom:40px;
+text-shadow:
+0 2px 12px rgba(0,0,0,.7);
+}
+
+.button{
+display:inline-block;
+padding:20px 36px;
+border-radius:999px;
+background:#d4af37;
+color:black;
+font-weight:800;
+font-size:18px;
+text-decoration:none;
+box-shadow:
+0 0 25px rgba(212,175,55,.4);
+}
+
+.button:hover{
+transform:scale(1.03);
+}
+
+.note{
+margin-top:25px;
+font-size:15px;
+opacity:.8;
+}
+
+@media(max-width:768px){
+
+h1{
+font-size:42px;
+}
+
+.subtitle{
+font-size:18px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+
+<div class="container">
+
+<div class="brand">
+SASHA F1T
+</div>
+
+<h1>
+RE:<span class="gold">КОМПОЗИЦИЯ</span>
+</h1>
+
+<div class="subtitle">
+Для мужчин, которые ходят в зал,<br>
+но хотят наконец выглядеть так,<br>
+будто действительно тренируются.
+</div>
+
+<a class="button" href="#">
+НАЧАТЬ RE:КОМПОЗИЦИЮ
+</a>
+
+<div class="note">
+Без еб@нутых диет и жизни в зале
+</div>
+
+</div>
+
+</section>
+
+</body>
+</html>
